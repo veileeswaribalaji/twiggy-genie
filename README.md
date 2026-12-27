@@ -63,7 +63,23 @@ BASE_URL=https://YOUR-APP.vercel.app npm run eval   # add DELAY_MS=20000 if rate
 
 ### Results
 
-Not yet run against a real model. Paste the table printed by the script here, with the model name and date.
+Run on 27 Dec 2026, Groq free plan.
+
+Run 1 (openai/gpt-oss-120b): 16/19 passed, 0 constraint violations,
+3.2 avg tool calls, 23.3 s avg latency, 5950 avg tokens, $0 (free plan).
+Failed: peanut-chat, gluten-free, jain-meal.
+9 intents hit the 100 requests/day limit.
+
+Run 2 (openai/gpt-oss-20b): 
+| Metric                | Value                |
+| Intents run           | 21 of 28 (7 errored) |
+| Task success          | 17/28                |
+| Constraint violations | 0                    |
+| Avg tool calls        | 3.1                  |
+| Avg latency           | 24.0 s               |
+| Avg tokens            | 6068                 |
+| Total cost            | $0.0000              |
+
 
 ## Limitations
 
