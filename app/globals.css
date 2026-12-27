@@ -1,0 +1,18 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 15px/1.5 system-ui, sans-serif; background: #fff8f3; color: #24150c; }
+main { max-width: 900px; margin: 0 auto; padding: 16px; }
+h1 { margin: 0 0 12px; color: #c2410c; }
+input, select, button { font: inherit; padding: 9px 12px; border: 1px solid #e3cfc1; border-radius: 8px; background: #fff; }
+button { background: #c2410c; color: #fff; border-color: #c2410c; cursor: pointer; }
+button:disabled { opacity: .5; }
+.form { display: grid; gap: 10px; max-width: 380px; }
+.layout { display: grid; gap: 16px; grid-template-columns: 1fr 260px; align-items: start; }
+.card { background: #fff; border: 1px solid #eeded2; border-radius: 12px; padding: 12px; }
+.log { min-height: 50vh; max-height: 65vh; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; }
+.msg { padding: 8px 12px; border-radius: 12px; white-space: pre-wrap; max-width: 85%; background: #f6ede6; }
+.msg.user { align-self: flex-end; background: #c2410c; color: #fff; }
+.trace { font-size: 12px; color: #7a6254; }
+.trace pre { overflow: auto; max-height: 160px; margin: 4px 0; }
+.row { display: flex; gap: 8px; margin-top: 10px; }
+.row input { flex: 1; min-width: 0; }
+@media (max-width: 700px) { .layout { grid-template-columns: 1fr; } }
